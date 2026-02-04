@@ -1,0 +1,110 @@
+```
+differential privacy/
+│
+├── 📄 Main Scripts (Essential Workflow)
+│   ├── diff_privacy.py                 ⭐ Main analysis script
+│   ├── tda_privacy_analyzer.py         ⭐ Core analyzer
+│   ├── generate_viz_from_csv.py        ⭐ Visualization generator
+│   └── organize_by_dataset.py          ⭐ Result organizer
+│
+├── 📖 Documentation
+│   ├── README.md                       ⭐ Main documentation (clean & focused)
+│   └── ORGANIZATION_SUMMARY.md         📋 This organization summary
+│
+├── 📚 Core Library
+│   └── tda_privacy/
+│       ├── core/                       Config, data structures
+│       ├── analysis/                   Topology, stats, density
+│       ├── perturbation/               Engine & directions
+│       ├── metrics/                    Error tracking
+│       └── visualization/              Plotting utilities
+│
+├── 📂 Data & Results
+│   ├── data/                           Input CSV files
+│   ├── results/                        Main output (by displacement)
+│   ├── results_k=5/                    K=5 experiments
+│   ├── results_k=10/                   K=10 experiments
+│   ├── results_random/                 Random experiments
+│   ├── results_uniform/                Uniform experiments
+│   ├── result_comparison/              Organized by dataset
+│   ├── comparative_analysis/           Comparative visualizations
+│   ├── debug_results/                  Debug outputs
+│   └── debug_results_minimal/          Minimal debug outputs
+│
+└── 🛠️ Peripheral Scripts (Development & Debugging)
+    └── peripheral_scripts/
+        │
+        ├── 🐛 Debugging & Testing
+        │   ├── debug_run.py
+        │   ├── minimal_debug.py
+        │   ├── test_perturbation.py
+        │   ├── test_rng.py
+        │   └── toggle_debug.py
+        │
+        ├── 🎨 Alternative Visualization Tools
+        │   ├── quick_compare.py
+        │   ├── batch_visualize.py
+        │   ├── comparative_visualization.py
+        │   └── viz.py
+        │
+        └── 📚 Documentation & History
+            ├── README.md                   Guide to peripheral scripts
+            ├── OLD_README.md               Original detailed README
+            ├── BUG_FIX_SUMMARY.md          Direction method bug fix
+            ├── COLUMN_FIX_SUMMARY.md       CSV column fix
+            ├── DEBUGGING_CHECKLIST.md      Debug workflow
+            ├── DEBUG_REFERENCE.md          Debug output guide
+            ├── MODIFICATION_SUMMARY.md     Three-path implementation
+            ├── VISUALIZATION_FIX_COMPLETE.md
+            └── VISUALIZATION_README.md     Visualization tools guide
+```
+
+---
+
+## 🎯 Main Directory: Clean & Focused
+
+**Only 6 files in the root:**
+1. `diff_privacy.py` - Run analysis
+2. `tda_privacy_analyzer.py` - Core implementation
+3. `generate_viz_from_csv.py` - Create visualizations ⭐
+4. `organize_by_dataset.py` - Organize results
+5. `README.md` - Documentation
+6. `ORGANIZATION_SUMMARY.md` - This file
+
+**Plus:**
+- `tda_privacy/` library folder
+- Data and result folders
+
+---
+
+## ✨ Key Points
+
+✅ **Main workflow is simple:** 3 essential scripts + 1 visualizer  
+✅ **`generate_viz_from_csv.py` kept as requested** for main visualization  
+✅ **All debug/test scripts** moved to `peripheral_scripts/`  
+✅ **All alternative viz tools** moved to `peripheral_scripts/`  
+✅ **All documentation preserved** in organized locations  
+✅ **Clean separation** between production and development  
+
+---
+
+## 🚀 Usage
+
+### Main Workflow
+```bash
+python diff_privacy.py              # Run analysis
+python generate_viz_from_csv.py     # Generate visualizations
+python organize_by_dataset.py       # Organize by dataset
+```
+
+### Debugging (when needed)
+```bash
+python peripheral_scripts/toggle_debug.py on
+python peripheral_scripts/minimal_debug.py
+```
+
+### Alternative Visualizations (when needed)
+```bash
+python peripheral_scripts/viz.py dino 10
+python peripheral_scripts/batch_visualize.py
+```

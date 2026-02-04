@@ -1,0 +1,16 @@
+big_slant.csv: 223 rows
+bullseye.csv: 143 rows
+circle.csv: 143 rows
+dino.csv: 143 rows
+dots.csv: 223 rows
+down_parab.csv: 143 rows
+high_lines.csv: 223 rows
+h_lines.csv: 143 rows
+random.csv: 143 rows
+slant.csv: 183 rows
+slant_down.csv: 143 rows
+slant_up.csv: 143 rows
+star.csv: 143 rows
+v_lines.csv: 143 rows
+wide_lines.csv: 143 rows
+x.csv: 143 rows
